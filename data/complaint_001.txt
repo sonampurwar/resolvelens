@@ -1,0 +1,12 @@
+CUSTOMER COMPLAINT FORM
+Customer Name: Priya Sharma
+Email: priya.sharma@example.com
+Phone: +91 98765 43210
+Complaint: Yes
+Category: Billing
+Product/Service: Premium Broadband Plan
+Issue: I was charged twice for my March bill (INR 1,499 two times) and my account shows a negative balance.
+Resolution: Duplicate charge reversed; refund will reflect in 5-7 working days.
+Escalation: No
+Supporting Documents: Yes - bank statement screenshot attached
+Status: Resolved

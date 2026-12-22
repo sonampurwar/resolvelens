@@ -1,0 +1,20 @@
+Subject: Update on your complaint regarding {issue_brief}
+
+Dear {customer_name},
+
+Thank you for bringing your concern to our attention.
+
+We have reviewed your complaint regarding {issue_brief}.
+
+Based on the information available in the complaint record, we would like to provide the following update:
+
+- Issue Summary: {issue_summary}
+- Resolution/Current Status: {resolution_or_status}
+
+We appreciate your patience and understanding while this matter is being addressed.
+
+Please feel free to contact us if you require any further clarification or assistance.
+
+Best regards,
+{team_name}
+{company_name}
